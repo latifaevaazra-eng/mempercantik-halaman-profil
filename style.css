@@ -1,0 +1,25 @@
+body {
+font-family: Arial, sans-serif;
+background-color: burlywood;
+color:  rgb(119, 119, 190);
+}
+h1 {
+color: rgb(119, 119, 190);
+text-align: center;
+}
+h2 {
+font-size: 24px;
+}
+
+.intro {
+font-size: 18px;
+line-height: 1.6;
+}
+#penting {
+color: red;
+font-weight: bold;
+}
+a {
+color: greenyellow;
+text-decoration: none;
+}
